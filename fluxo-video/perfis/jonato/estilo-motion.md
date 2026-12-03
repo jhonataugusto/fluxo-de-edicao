@@ -1,52 +1,84 @@
-# Estilo de motion — jonato ("dossiê animado")
+# Estilo de motion: jonato v2 ("pôster em luto")
 
-Origem: refs 01 (Odda) e 02 (Cellbit), analisadas em 2026-11-04 (`analises/sintese.md`). Tendência, não regra.
+Origem: `analises/sintese-v2.md` (refs 03, 04, 05, 09, 10, 11), 2026-11-16. Tendência, não regra.
 Numeração igual à do `guias/oficio-motion.md` da skill fluxo-de-edicao; onde contraria o ofício, vale este perfil.
 
+## §0 Os três modos
+
+| Modo | Quando | Base |
+|---|---|---|
+| **Pôster** | gancho, listas, dados, ideias abstratas, picos de energia | Kranio (09) |
+| **Documentário** | contexto, citações, fontes, reflexão, revelação lenta | Lemmino, Hoog, Fern (04, 05, 03) |
+| **Cena PSX** | a OC reagindo, respiro entre blocos, momentos emocionais | Zedin (10, 11), adaptado ao 3D |
+
+A receita de cada vídeo diz quanto de cada modo usar.
+
 ## §1 Velocidade
-- Duas marchas: **deriva** (padrão, lenta, clima de documento) e **energia** (gancho, revelações, listas). (refs 01 e 02)
-- Ritmo de troca: ~3 trocas visuais a cada 10 s; um plano/animação dura ~2,4–2,6 s em mediana. (01: 2,56 s; 02: 2,38 s)
+
+- **Padrão = respiro** (decisão do jonato): planos de 4–9 s. (03: 4,2 s; 05: 4,8 s; 09b: 9,1 s)
+- **Rajada** só no gancho e em 1–2 picos por vídeo, de 3–5 s cada: cortes de ~1 s, até ~7 por 10 s. (09a: 7,3 cortes/10 s, plano mediano 1,0 s)
+- **Plano único longo** permitido no modo documentário: até ~30 s com a câmera andando. (04: 30 s sem corte)
+- Média do vídeo inteiro: ~1,5–2,5 cortes a cada 10 s. (03, 05, 10, 11: 2,0–2,5)
 
 ## §2 Curvas
-- **A medir** na primeira motion real (comparar quadro a quadro com `power2.out`, `expo.out`…). Até lá, vale o ofício.
+
+- **A medir** na primeira motion real (entradas de palavra do Kranio, deriva do Lemmino). Até lá: entradas de texto rápidas e sem quique; derivas lineares ou `sine.inOut`. Nada de overshoot elástico (não combina com melancolia).
 
 ## §3 Câmera virtual
-- **Nunca parada.** Em deriva: 1–5 %/s de zoom ou deslocamento. (02: 1–5 %/s em todos os planos de documento e rosto)
-- Em energia: afastamento contínuo de 10–35 %/s enquanto os elementos entram. (01: −10 a −36 %/s em 7 de 9 planos)
-- Revelação: aproximação de +15–25 %/s no elemento final. (01: +13 e +24 %/s)
-- Momento "entrar no documento": a câmera voa para dentro do texto (até ~80 %/s), virando a transição. (02: 6,1–12,9 s)
+
+- **Pôster:** quase parada enquanto a frase se monta (09b: 11 % dos quadros com movimento); em rajada, punch-ins em sequência (09a: 10 em 30 s); no fechamento de ideia, um zoom contínuo forte é permitido uma vez (09c: ~29 %/s).
+- **Documentário:** deriva contínua e lenta, atravessando documentos no espaço (04: 54 % em movimento, ~9 %/s; 05: 80 %, ~6 %/s).
+- **Cena PSX:** quase parada (10: 10 %, 1 %/s; 11: 18 %, 3 %/s). A vida vem da OC, não da câmera.
 
 ## §4 Troca de cena
-- **Assinatura: clarão de luz ciano** (light leak) de 2–3 frames (~0,1 s) cobrindo o corte. (02: verde, 1–3 frames, em 7 de 10 cortes; cor trocada para o ciano do perfil)
-- Alternativas: wipe por traço osso que transforma um ícone em outro (01: 2,67 s); blur de movimento de ~0,18 s (01: 22,04 e 24,82 s); smash zoom de ~0,1 s seguido de corte seco (01: 16,73 s).
-- Antes de uma revelação: **1–2 s de preto ou quase vazio**. (01: 26,7–28,75 s)
-- Troca de cor do chão por trecho (ver `identidade.md`). (01)
-- Nada de dissolve longo.
+
+- **Corte seco** é o padrão. (09)
+- **Troca de tela inteira** fundo → acento → papel como corte no modo pôster. (09)
+- **Match cut pela forma**: a forma do fim de um plano vira a do começo do próximo (gota preta → gota vermelha). (09)
+- **Corte para preto com silêncio** antes de revelação: 1–2 s. (adaptação melancólica; mantido da v1)
+- **Faixas de cinema entrando/saindo** marcam a passagem para o modo documentário ou para uma cena PSX séria.
+- Nada de dissolve longo nem light leak (a assinatura ciano da v1 saiu).
 
 ## §5 Entradas e saídas
-- Cards e prints entram de fora da tela, em perspectiva 3D, e se empilham (o anterior recua e escurece). (01: 9,6–13 s)
-- Ícones nascem no centro do palco, com sombra no chão.
+
+- Texto entra **no lugar**, palavra por palavra, sem deslizar de longe. (09b)
+- Documentos e prints entram em perspectiva e ficam flutuando no espaço 3D escuro. (04)
+- Cards de interface falsa entram inteiros, como tela. (09)
 
 ## §6 Texto vivo
-- **Máquina de escrever** em IBM Plex Mono, acompanhando a narração (~12–15 caracteres/s). (02, estimado pelos quadros)
-- **Revelação embaralhada** (letras trocando até formar a palavra) para números e palavras-chave. (01: "7 MESES")
-- Palavra-chave da frase em ciano; o resto em osso.
+
+- **Frase montada**: palavras surgindo uma a uma no ritmo da narração, às vezes fora de ordem e se reorganizando. (09b: 1:52–2:00)
+- **Palavra de impacto** em tela cheia, Big Shoulders Black. (09)
+- **Rótulo mono** pequeno sob imagens e símbolos (fonte, código, data). (09: "U+0550")
+- Melancólico: nas frases de reflexão, menos palavras na tela, mais espaço vazio, entrada um pouco mais lenta (fade curto em vez de corte).
 
 ## §7 Camadas e profundidade
-- Fundo → chão/palco → elemento principal → camada ARG (texto cifrado, pontos vermelhos, linhas de varredura) → grão e poeira. (02)
-- Dupla exposição (mapa, dados) sobre a filmagem de jogo nos trechos de "investigação". (02: 17,7–20 s)
+
+- Pôster: fundo chapado → imagem xerox/duotone → tipografia → rótulos mono → grão. (09)
+- Documentário: fundo escuro → documentos em profundidade (foco nos da frente) → acento com glow → grão. (04, 05)
+- Cena PSX: ver `estilo-oc.md`.
 
 ## §8 Movimento secundário
-- Poeira flutuando e grão sempre presentes, discretos. (02)
-- Glitch e linhas de varredura só em ícones/pistas, nunca no texto principal. (02: chaves)
+
+- Grão de filme sempre, leve.
+- Xerox "fervendo" (limiar que muda 2–3 vezes por segundo) só em imagem do modo pôster. (09)
+- Poeira e partículas: só nos cenários PSX, se o cenário pedir.
 
 ## §9 Sobre o apresentador
-- Quando o personagem ou a facecam aparecer: fundo escuro e luz de recorte no ciano ou lilás. (02: rosto em fundo quase preto, brilho médio 14–24/255)
+
+- Não há rosto do jonato. A presença é a **OC** (ver `estilo-oc.md`) ou uma **silhueta** chapada no modo pôster. (09: silhueta em vez de rosto)
 
 ## §10 Render ou pós
-- Glow, grão e light leak: preferir na animação (render com transparência) para manter o controle.
+
+- Duotone, xerox, retícula e grão: preferir na animação/render (controle por plano). Letterbox: na edição, para poder ajustar.
 
 ## §11 Evitar
-- Mais de um acento neon na tela.
-- Tela totalmente parada por mais de ~1 s fora de uma pausa intencional.
+
+- Rajada fora do gancho e dos picos combinados na receita.
+- Mais de um acento por tela.
+- Filtro VHS no vídeo inteiro.
 - Copiar peças das referências.
+
+## Ilustração 3D (aprovada 2026-12-02)
+
+Explicação técnica em ilustração vetorial num espaço 3D com câmera andando, feita no raea: ver `ilustracao-3d/ESTILO.md` (base `comum.tsx` e exemplos).

@@ -1,0 +1,43 @@
+{
+  "meu_canal": {"nome": "jonato", "id": "UCeCDwNxnxeqEkLdZGcsO6EQ"},
+  "em_alta": {
+    "Em alta no Brasil": {
+      "idioma": "pt",
+      "buscas": ["ia criando jogo", "claude opus 5.6 jogo", "gpt 6.3 astra jogo", "ia recriando jogos", "ia jogando", "vibe coding jogo",
+                 "nova ia jogos", "ia minecraft", "criei um jogo", "jogo indie", "jogos com amigos", "gta 6"]
+    },
+    "Em alta na gringa": {
+      "idioma": "en",
+      "buscas": ["claude opus 5.6 game", "gpt 6.3 astra game", "ai vs human game", "vibe coding game", "ai recreating games", "ai npc game",
+                 "i made gta 6 with ai", "claude made a roblox game", "ai learns to play", "i made a game in 24 hours", "making a game in", "gta 6"]
+    }
+  },
+  "concorrentes": [
+    {"nome": "Leozera", "id": "UCE56_LVw83-LpgPKxty78KQ"},
+    {"nome": "Toddyn", "id": "UC0NC9if2KdJDdaVvJDPurcQ"},
+    {"nome": "oBrian", "id": "UCSmOFaCuWoTDMq0W0koZdNQ"},
+    {"nome": "GabrielnjlcDEV", "id": "UC9Etk9IzVB6EVxFt6AgySyw"},
+    {"nome": "Diego Tá Fazendo Um Joguin", "id": "UCoxhWj1nuB9JpEOHbG0nG1w"},
+    {"nome": "Caverna da IA", "id": "UCmaXrBE6J0i_r4m6Y0EpD_Q"},
+    {"nome": "Zé Dev", "id": "UCbH3mGaJbTb6bR-l4Ipn4Gw"},
+    {"nome": "Kensho | IA e Jogos", "id": "UCatO37hekeo0X3i5B4lh3mA"},
+    {"nome": "MagmaDev", "id": "UCNYXxX72LuCUCpuSz_R42zg"},
+    {"nome": "Haljoy", "id": "UC6hD6IrSLBB3cYxvieIFbMA"},
+    {"nome": "Paulo Galletti", "id": "UC7R0wS5MwCENIfc5jJNPSwg"},
+    {"nome": "Ferplay", "id": "UCn1OQWbUM8PE_Utd3OPAm9w"}
+  ],
+  "temas": [
+    "fiz um jogo com ia",
+    "ia recriando jogos",
+    "chatgpt vs claude criando jogo",
+    "ia criou jogo enquanto eu dormia",
+    "ia jogando",
+    "mod de minecraft com ia",
+    "criar jogo no roblox com ia",
+    "gta 6 com ia",
+    "jogo de futebol com ia",
+    "fiz um jogo em 24 horas",
+    "devlog jogo indie",
+    "lendas da amazônia terror"
+  ]
+}

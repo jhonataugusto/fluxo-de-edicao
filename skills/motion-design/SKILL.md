@@ -1,6 +1,6 @@
 ---
 name: motion-design
-description: Use this skill whenever motion, animation, timing, easing, or composition over time is the subject. Triggers on "animate", "motion", "easing", "timing", "keyframe", "transition", "stagger", "loop", "bounce", "overshoot", "follow-through", "anticipation", "12 principles", "motion hierarchy", "composition for motion". Does NOT trigger on still design, static layout, color theory, or typography in isolation. Pair with aftereffects-motion or blender-motion when a tool is named. Load this first; specialists layer on top.
+description: Use this skill when the user is designing, reviewing or fixing motion (animation timing, easing, staggering, transitions between shots or states, composition over time). Does NOT trigger on still design, static layout, color theory, or typography in isolation. Pair with blender-motion when Blender is the tool. Load this first; specialists layer on top.
 ---
 
 # Motion Design

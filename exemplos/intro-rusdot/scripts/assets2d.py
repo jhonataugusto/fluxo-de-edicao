@@ -8,7 +8,7 @@ from PIL import Image, ImageDraw, ImageFilter, ImageFont
 
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 ASSETS, OUT = os.path.join(BASE, "assets"), os.path.join(BASE, "assets2d")
-FONTES = r"C:\Users\jhonata\Documents\fluxo-video\perfis\jonato\fontes"
+FONTES = r"C:\Users\jhonata\Documents\canal-jonato\fluxo-video\perfis\jonato\fontes"
 os.makedirs(OUT, exist_ok=True)
 LAR, AZUL, OSSO, GRAF, GRAF2, CINZA = (232, 68, 28), (71, 140, 191), (237, 230, 218), (24, 24, 29), (33, 32, 41), (138, 133, 151)
 TIT, MONO, MONOB = "BigShouldersDisplay-Black.ttf", "IBMPlexMono-Regular.ttf", "IBMPlexMono-Bold.ttf"
@@ -136,7 +136,7 @@ for k in range(3):
         d.ellipse((x - r, y - r, x + r, y + r), fill=(255, 190, 150, rnd.randint(60, 160)))
     salvar(im.filter(ImageFilter.GaussianBlur(1.2)), f"poeira_{k}")
 # OC do jonato (emoções, PNG com transparência) com brilho de contorno suave
-BRANDING = r"C:\Users\jhonata\Desktop\jonato branding"
+BRANDING = r"C:\Users\jhonata\Documents\canal-jonato\branding"
 for arq, nome in (("Normal.png", "oc_normal"), ("Aceno.png", "oc_aceno"), ("Empolgado.png", "oc_empolgado"),
                   ("Irritado.png", "oc_irritado"), ("Triste .png", "oc_triste")):
     oc = Image.open(os.path.join(BRANDING, arq)).convert("RGBA").resize((1400, 1400), Image.LANCZOS)

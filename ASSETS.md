@@ -3,7 +3,7 @@
 Os assets **não vão para o GitHub**: são packs de terceiros (cerca de 1 GB) e a licença deles não permite redistribuir. Eles ficam só no computador, numa pasta `assets/` na raiz deste repositório (ignorada pelo `.gitignore`):
 
 ```
-C:\Users\jhonata\Documents\fluxo-de-edicao\assets\
+C:\Users\jhonata\Documents\canal-jonato\fluxo-de-edicao\assets\
 ```
 
 Em outro computador: clone o repositório e copie o pack para `<repo>\assets\` com a mesma estrutura. As skills e os scripts procuram os arquivos lá.

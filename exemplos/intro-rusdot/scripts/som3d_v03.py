@@ -11,7 +11,7 @@ from pathlib import Path
 import numpy as np
 
 SR, DUR = 48000, 32.3
-PACK = Path(r"C:\Users\jhonata\Documents\fluxo-de-edicao\assets\Sfx\Ultimate sfx pack\Ultimate Sfx Pack Collection")
+PACK = Path(r"C:\Users\jhonata\Documents\canal-jonato\fluxo-de-edicao\assets\Sfx\Ultimate sfx pack\Ultimate Sfx Pack Collection")
 AUDIO = Path(__file__).resolve().parent.parent / "audio"
 W, I, S, G = "WHOOSHES N BUILDUPS/", "IMPACTS/", "SPECIAL/", "Sfx (110+)/"
 

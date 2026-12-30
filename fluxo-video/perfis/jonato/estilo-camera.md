@@ -1,22 +1,27 @@
-# Estilo de câmera — jonato
+# Estilo de câmera: jonato v2
 
-Origem: refs 01 (Odda) e 02 (Cellbit), analisadas em 2026-11-04 (`analises/sintese.md`). Tendência, não regra.
-Vale para a filmagem (gameplay, facecam): zooms e movimentos feitos na edição.
+Origem: `analises/sintese-v2.md`, 2026-11-16. Tendência, não regra.
+Vale para gameplay e cenas renderizadas (zooms e movimentos feitos na edição ou na câmera 3D). Não há facecam.
 
-## Aproximação lenta
-- Padrão: deriva contínua de 1–4 %/s no plano inteiro (nunca travado). (02: +1 a +4 %/s nos planos de rosto e documento)
-- Alternar o sentido entre planos vizinhos (aproxima, afasta) para não virar fórmula. (02: +2, +1, +3,8, −2,9, −2,3 %/s)
+## Por modo
 
-## Punch
-- Punch-in rápido (~6 % ou mais em até 4 frames) só em ênfase de frase ou susto. (02: 13 punches em 30 s, concentrados nos trechos de documento; 01: 6)
-- Smash zoom forte (~0,1 s) seguido de corte seco, para o "olha isso". (01: 16,73 s)
+| Modo | Movimento | Números (origem) |
+|---|---|---|
+| Pôster | parada enquanto o texto monta; punch-ins em sequência na rajada; 1 zoom forte por vídeo para fechar uma ideia | 09b: 11 % em movimento; 09a: 10 punch-ins em 30 s; 09c: ~29 %/s |
+| Documentário | deriva lenta e contínua, quase sempre andando | 03: 68 %, ~5 %/s; 05: 80 %, ~6 %/s; 04: 54 %, ~9 %/s |
+| Cena PSX | quase parada; mudanças de ângulo por corte, não por movimento | 10: 10 %, ~1 %/s; 11: 18 %, ~3 %/s |
 
-## Gancho x corpo
-- Gancho (primeiros ~30 s): câmera mais rápida (10–35 %/s nos trechos animados). (01)
-- Corpo: deriva lenta, punches raros.
+## Gameplay
 
-## Rosto
-- Sem travar no rosto: o enquadramento deriva junto com a câmera. (02)
+- Gameplay fora da TV: deriva lenta de 2–5 %/s (documentário); alternar o sentido (aproxima, afasta) entre planos vizinhos.
+- Punch-in rápido só em susto ou ênfase forte, e só na rajada.
+
+## Ângulos de cinema (cena PSX)
+
+- Ângulo de dentro de objeto (de dentro da TV, de dentro do armário, de baixo da cama). (Zedin, amostra "irmã": POV de dentro da geladeira)
+- Plano aberto parado com a OC pequena no cenário para os momentos de solidão.
+- Close parado nos olhos/rosto da OC para reação.
 
 ## A medir
-- Escala do plano fechado e força exata do punch na sua gravação: medir no primeiro vídeo real.
+
+- Curva e força exata dos punch-ins e da deriva: medir na primeira motion real.

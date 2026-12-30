@@ -8,7 +8,7 @@ ARGS = sys.argv[sys.argv.index("--") + 1:]
 SAIDA, TESTE = ARGS[0], [int(f) for f in ARGS[1:]]
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # _CLAUDE
 ASSETS = os.path.join(BASE, "assets")
-FONTES = r"C:\Users\jhonata\Documents\fluxo-video\perfis\jonato\fontes"
+FONTES = r"C:\Users\jhonata\Documents\canal-jonato\fluxo-video\perfis\jonato\fontes"
 FPS, TOTAL = 30, 969
 
 

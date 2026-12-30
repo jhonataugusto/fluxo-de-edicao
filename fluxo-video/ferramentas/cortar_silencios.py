@@ -1,7 +1,7 @@
 """Corta os silêncios de uma fala usando os tempos por palavra da transcrição.
 
 Uso: python -P cortar_silencios.py <audio> --transcricao transcricao.json --saida <pasta> [--versao 01]
-     [--respiro 0.10] [--antes 0.04] [--depois 0.08]
+     [--respiro 0.10] [--antes 0.04] [--depois 0.15]
 Saída (nunca sobrescreve): voz_cortada_v<versao>.wav, cortes_v<versao>.json ({trechos[{de,ate}], duracao_antes_s,
 duracao_depois_s}) e transcricao_cortada_v<versao>.json (mesmo formato da transcrição, com os tempos novos).
 Silêncio entre palavras maior que o respiro vira respiro; emendas com micro-fade de 8 ms para não estalar.
@@ -16,7 +16,8 @@ ap.add_argument("--saida", required=True)
 ap.add_argument("--versao", default="01")
 ap.add_argument("--respiro", type=float, default=0.10, help="silêncio máximo mantido entre palavras (s)")
 ap.add_argument("--antes", type=float, default=0.04, help="folga antes de cada palavra (s)")
-ap.add_argument("--depois", type=float, default=0.08, help="folga depois de cada palavra (s)")
+ap.add_argument("--depois", type=float, default=0.15,  # 0,08 comia o fim de S, T e D (devlog Umbriver #1, 23/11)
+                help="folga depois de cada palavra (s)")
 a = ap.parse_args()
 
 SR = 48000

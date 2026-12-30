@@ -10,7 +10,7 @@ from pathlib import Path
 import numpy as np
 
 SR, DUR = 48000, 32.3
-PACK = Path(r"C:\Users\jhonata\Documents\fluxo-de-edicao\assets\Sfx")
+PACK = Path(r"C:\Users\jhonata\Documents\canal-jonato\fluxo-de-edicao\assets\Sfx")
 AUDIO = Path(__file__).resolve().parent.parent / "audio"
 
 

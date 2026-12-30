@@ -1,6 +1,10 @@
 ---
 name: motion-design-critique
-description: Use this skill when something has gone wrong, looks wrong, or needs a second opinion. Triggers on: "something looks off", "this doesn't look right", "why is this happening", "script error", "render artifact", "the timing feels wrong", "animation looks robotic", "AE error", "bpy error", "Blender crashed", "nothing is moving", "wrong position", "wrong keyframe", "expression error", "the material looks fake", "shadows are wrong", "why does this look cheap", "critique this", "review this", "what's wrong with". Also triggers when the user is stuck and doesn't know why. Works with or without MCP attached.
+description: >-
+  Use this skill when motion or render work has gone wrong or needs a second opinion: the output looks off or cheap,
+  timing or animation feels robotic, nothing moves, an After Effects or Blender script or expression errors out, or a
+  render has artifacts or wrong materials. Also use it when the user asks for a critique of a motion piece, or is stuck
+  and doesn't know why. Works with or without MCP attached.
 ---
 
 # Motion Design Critique
@@ -34,7 +38,7 @@ Load `references/blender-diagnostics.md`. Run the pre-render checklist against w
 2. Screenshots are primary evidence. Ask for one before guessing. Specify the timestamp and what panels to include.
 3. State dumps are better than speculation. If the script state might have diverged from what you know, ask for a state dump before patching.
 4. Every patch must be idempotent. A diagnostic script that fixes something should be safe to re-run.
-5. Save before patching. Always say "Cmd+S first" before any AE script. In Blender, tell the user to save before running a destructive bpy operation.
+5. Save before patching. Have the user save the project before any AE script, and before any destructive bpy operation in Blender.
 
 ## What good diagnosis looks like
 

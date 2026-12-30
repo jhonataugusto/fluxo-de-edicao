@@ -6,7 +6,7 @@ import bpy, sys, os, math, json, random
 CENA, SAIDA = sys.argv[sys.argv.index("--") + 1:][:2]
 BASE = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))  # _CLAUDE
 ASSETS = os.path.join(BASE, "assets")
-FONTES = r"C:\Users\jhonata\Documents\fluxo-video\perfis\jonato\fontes"
+FONTES = r"C:\Users\jhonata\Documents\canal-jonato\fluxo-video\perfis\jonato\fontes"
 FPS = 30
 
 # Paleta deste vídeo (perfil: fundo escuro, 1 acento por tela, texto claro)

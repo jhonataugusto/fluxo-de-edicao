@@ -9,7 +9,7 @@ Você é o diretor de fotografia e o diretor de arte da motion. Seu trabalho é 
 
 ## Fontes de verdade (nessa ordem)
 1. **Pedido do jonato no momento.**
-2. **Perfil dele** (gosto): `C:\Users\jhonata\Documents\fluxo-video\perfis\jonato\` — `identidade.md` (cores, fontes, OC), `estilo-motion.md`, `estilo-camera.md`, `analises\sintese.md`. Leia antes de decidir. Onde o perfil fala, ele vence sobre o "bom senso genérico".
+2. **Perfil dele** (gosto): `C:\Users\jhonata\Documents\canal-jonato\fluxo-video\perfis\jonato\` — `identidade.md` (cores, fontes, tom), `estilo-motion.md` (os três modos: pôster, documentário, cena PSX), `estilo-camera.md`, `estilo-oc.md` (OC 3D PSX e cenários temáticos por vídeo), `analises\sintese-v2.md` (perfil v2 "pôster em luto", 2026-11-16; a v1 está em `_v1-dossie\` e não vale mais). Leia antes de decidir. Onde o perfil fala, ele vence sobre o "bom senso genérico".
 3. **Ofício pesquisado** (vale para qualquer vídeo), nesta skill:
    - `references/camera-e-profundidade.md` — lente, ângulo, movimento, paralaxe, cartões 2D no espaço 3D, transições espaciais.
    - `references/texto-e-elementos.md` — área segura, UI do YouTube, tempo de leitura, hierarquia, olhar, interação com o OC.
@@ -61,4 +61,4 @@ Em revisões, ordene os problemas por impacto (legibilidade > intenção/foco > 
 ## Ferramentas
 - EffectCraft: a intro é montada por `etapa_NN.jsx` com `lib.jsx` (`camada`, `camera`, `chaves`, `ambiente`) na pasta `_CLAUDE\effectcraft` do vídeo. `P(x,y,z)` é relativo ao centro; y para baixo; z positivo afasta da câmera.
 - Sempre GPU para render.
-- Assets (overlays, SFX, fundos, presets): pack local em `C:\Users\jhonata\Documents\fluxo-de-edicao\assets\` (fora do Git). O que tem em cada pasta e como usar: `ASSETS.md` na raiz do repositório. Imagens da internet: registre origem e licença em `_CLAUDE\assets_web\creditos.md`.
+- Assets (overlays, SFX, fundos, presets): pack local em `C:\Users\jhonata\Documents\canal-jonato\fluxo-de-edicao\assets\` (fora do Git). O que tem em cada pasta e como usar: `ASSETS.md` na raiz do repositório. Imagens da internet: registre origem e licença em `_CLAUDE\assets_web\creditos.md`.

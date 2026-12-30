@@ -35,7 +35,7 @@ These are Adewale's rules for directing Claude in Blender. Apply them to every s
 
 ## Hard rules
 
-1. Audit the scene before acting. Call `get_objects_summary` or equivalent. Never assume objects exist or are named a specific way.
+1. Audit the scene before acting. Call `get_scene_info`. Never assume objects exist or are named a specific way.
 2. EEVEE preview renders for every iteration. Full Cycles is a user-triggered F12. Never tell the user to wait while Cycles renders via MCP.
 3. Before final render: audit for hidden objects, wrong material assignments, camera framing, render settings. Catching a hidden object beats finding it in the render output.
 4. bpy scripts must be idempotent. Anything that sets a value should safely overwrite a previous value without requiring a clean scene.
